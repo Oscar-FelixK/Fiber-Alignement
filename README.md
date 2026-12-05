@@ -1,3 +1,5 @@
+AI Declaration: Claude was used to generate the code and readme. 
+
 # Fibre Alignment Analysis
 
 Quantify fibre alignment in microscopy images using a **structure tensor** (gradient-based orientation analysis). The method needs no fibre segmentation or tracing, so it works on dense, overlapping fibres in many orientations, including images where some fibres are out of focus.
